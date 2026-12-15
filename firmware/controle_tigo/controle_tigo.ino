@@ -38,7 +38,7 @@ const uint8_t ENC_A_FR = 3;
 const uint8_t ENC_B_FR = 49;
 
 const uint8_t ENC_A_RR = 2;
-const uint8_t ENC_B_RR = 48;
+const uint8_t ENC_B_RR = A1;
 
 // Instâncias dos 4 encoders
 Encoder encFL(ENC_A_FL, ENC_B_FL);
