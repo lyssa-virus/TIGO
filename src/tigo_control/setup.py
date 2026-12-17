@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'rectangle_node = tigo_control.rectangle_node:main',
         ],
     },
 )
